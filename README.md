@@ -3,7 +3,6 @@
 **Effective Date:** December 6, 2026  
 **App Name:** Alarmo  
 **Package Name:** `app.alarmo.mission`  
-**Developer Contact:** ishaiknadeem@gmail.com
 
 ---
 
@@ -57,4 +56,3 @@ We may update this Privacy Policy if new features are added in future versions o
 ## 7. Contact Us
 
 If you have any questions about this Privacy Policy, contact us at:  
-**Email:** ishaiknadeem@gmail.com
